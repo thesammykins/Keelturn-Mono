@@ -268,8 +268,10 @@ export function expand(project) {
     '.745 M300 218 C183 218 119 286 119 402 C119 518 183 586 300 586 C417 586 481 518 481 402 C481 286 417 218 300 218 Z'), 2);
   pair('∴∵', '1.19 M300 255 M125 593 M475 593', 0, 3, flip);
   put('∼', '.873 M104 496 C193 224 407 624 496 352');
-  put('≃', paths(move(g['~'].d, 0, -111), move(g['−'].d, 0, 119)), 0, 2);
-  put('≅', paths(move(g['~'].d, 0, -231), move(g['='].d, 0, 134)), 0, 3);
+  // Stacked operators need the shallower wave from ≈ to clear the bar below.
+  const wave = g['≈'].d.split('\n')[0];
+  put('≃', paths(move(wave, 0, 5), move(g['−'].d, 0, 119)), 0, 2);
+  put('≅', paths(move(wave, 0, -115), move(g['='].d, 0, 134)), 0, 3);
   pair('≔≕', paths('1.07 M134 298 M134 550', '.838 M337 310 L501 310 M337 538 L501 538'), 0, 4);
   put('≡', '.828 M105 215 L495 215 M105 424 L495 424 M105 633 L495 633', 0, 3);
   put('≢', paths(g['≡'].d, '.796 M468 50 L132 798'));

@@ -51,10 +51,11 @@ def formats(vf, text_count):
         # A font manager may see the variable and static files together.
         family = "Keelturn Mono Static"
         name = family.replace(" ", "") + "-" + style.replace(" ", "")
+        identity = font["name"].getDebugName(3).rsplit(";", 1)[0]
         for index, value in {
             1: family,
             2: style,
-            3: "1.000;NONE;" + name,
+            3: identity + ";" + name,
             4: family + " " + style,
             6: name,
             16: family,

@@ -1,17 +1,39 @@
 {
   "advances": 4059568,
   "alternates": 60,
-  "distinctions": 1850,
+  "closest": {
+    "other": {
+      "axes": [
+        900,
+        60,
+        0
+      ],
+      "difference": 0.1261080057066679,
+      "pair": "0O",
+      "px": 32
+    },
+    "regularBold": {
+      "axes": [
+        700,
+        100,
+        0
+      ],
+      "difference": 0.14522602450359104,
+      "pair": "0O",
+      "px": 18
+    }
+  },
+  "distinctions": 490694,
   "files": {
-    "KeelturnMono-VF.ttf": "02a712a3e0baf8b249c4d94966f1055f601aad66e549af6428710a55a1c5fa63",
-    "KeelturnMono-VF.woff2": "7c4476582dd827453587808c500c015296ce82f2e35a596273c33a90943f4d0f",
-    "static/KeelturnMonoStatic-Bold.ttf": "9f3eb12be4d56a3968befd427d26bbb1f5998f0394ca8d6fe4217a23d4c25256",
-    "static/KeelturnMonoStatic-BoldItalic.ttf": "1ee84dfaafd2d39ff9e245b0ceb994fb9188476fd2be3fd8d0dacf4e62efb983",
-    "static/KeelturnMonoStatic-Italic.ttf": "0e41a59ad8d6b2f0db23cd776b5ab0f18d0b7444fd8e0fd113ba4c91f66314ca",
-    "static/KeelturnMonoStatic-Regular.ttf": "38c60fc8f6eb8d6f6689bcbe245bc79e33168650e897bd2582c6710eb4944ec9"
+    "KeelturnMono-VF.ttf": "e715c82442dd5dce7e37d49caf0f6d3c09466eec3be6aebc7ee5eff821b4fdfd",
+    "KeelturnMono-VF.woff2": "43bfe6fc39786c5e3370c9fbacaddd7cb1595584abe2d1e8ecb0a2d2a6f5352f",
+    "static/KeelturnMonoStatic-Bold.ttf": "b5bedbec887575bb626bad7b6078e87fe28bb703d9d5166afcbb01f971c9a79d",
+    "static/KeelturnMonoStatic-BoldItalic.ttf": "177d922d9e0ae4f38c828acedf1ff72d7e8659f858ec878be0070f21a5a37ca0",
+    "static/KeelturnMonoStatic-Italic.ttf": "09d5f2f03994d1069790139a8158ad9cb4631aa9754542e581bbab404c898fb4",
+    "static/KeelturnMonoStatic-Regular.ttf": "07c29c34ac3ec81a2ed0da46004fdbeead5b1d53a12f0ff4fd1042a37dc6d4d9"
   },
   "gridChecks": 117264,
-  "hintedRasters": 2162613,
+  "hintedRasters": 2684461,
   "locations": 349,
   "mappingRasters": 416196,
   "mappings": 11561,
@@ -19,5 +41,5 @@
   "presets": 120,
   "railChecks": 3936,
   "rasters": 202071,
-  "retainedDetails": 12844
+  "retainedDetails": 12992
 }

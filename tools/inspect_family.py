@@ -25,9 +25,12 @@ def shape(font, text, pitch, features=None):
 
 
 def inspect(folder, work):
+    from quality import check_publication
+
     if not __debug__:
         raise ValueError("Run the build without -O")
-    drawings = json.loads((work / "project.json").read_bytes())["glyphs"]
+    project = json.loads((work / "project.json").read_bytes())
+    drawings = project["glyphs"]
     styles = json.loads((work / "styles.json").read_bytes())
     ids = {c: i for i, c in enumerate(sorted(drawings), 1)}
     alternate = {c for style in styles for c in style["map"].values()}
@@ -69,6 +72,7 @@ def inspect(folder, work):
             else:
                 ttf = file
             f = TTFont(ttf, checkChecksums=2)
+            check_publication(f, project)
             variable = "fvar" in f
             names = f["name"]
             family = "Keelturn Mono" if variable else "Keelturn Mono Static"

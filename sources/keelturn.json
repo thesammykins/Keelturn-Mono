@@ -2,13 +2,22 @@
   "version": 1,
   "family": "Keelturn Mono",
   "vendor": "NONE",
+  "publication": {
+    "version": "1.001",
+    "publisher": "Sammykins Inc",
+    "designer": "AI agents using Cue",
+    "description": "Keelturn Mono is a variable typeface for code and terminals. AI agents generated all original Keelturn lettering and artwork using Cue. No human drew or manually adjusted those outlines. People directed and reviewed the work. The bundled Nerd Fonts symbols are third-party artwork by their respective authors.",
+    "url": "https://github.com/thesammykins/Keelturn-Mono",
+    "license": "SIL Open Font License, Version 1.1. See bundled third-party notices for symbol credits and licenses.",
+    "licenseUrl": "https://openfontlicense.org/"
+  },
   "monospace": true,
   "tabular": true,
   "sample": "if (n !== 0 && isOk[i]) return m[i] / 10;",
   "glyphs": {
     "0": {
       "advance": 600,
-      "d": ".93 M300 59 C180 59 106 126 106 264 L106 480 C106 618 180 685 300 685 C420 685 494 618 494 480 L494 264 C494 126 420 59 300 59 Z\nF M300 292 Q343 292 343 333 L343 411 Q343 452 300 452 Q257 452 257 411 L257 333 Q257 292 300 292 Z",
+      "d": ".93 M300 59 C188 59 115 115 115 196 L115 548 C115 629 188 685 300 685 C412 685 485 629 485 548 L485 196 C485 115 412 59 300 59 Z\nF M300 288 Q344 288 344 332 L344 412 Q344 456 300 456 Q256 456 256 412 L256 332 Q256 288 300 288 Z",
       "check": {
         "parts": 2,
         "holes": 1,
@@ -1025,7 +1034,7 @@
     },
     "~": {
       "advance": 600,
-      "d": ".871 M101 464 C190 267 410 581 499 384",
+      "d": ".871 M101 482 C190 207 410 641 499 366",
       "check": {
         "parts": 1,
         "holes": 0,

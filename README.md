@@ -161,8 +161,14 @@ Every sheet comes from the variable TTF at Regular. Open a sheet at full size to
 
 ## When a pixel matters
 
-An early `ą` grew a second opening at weight 425, width 70 and slant −16°. Neither neighbouring preset showed it. The [build](BUILD.md) now checks 349 locations, including the spaces between presets. The [proof record](proof/build.json) identifies the six files by SHA-256.
+At 13 px, a dot can be separate from the walls of a zero and still be hard to see. In 1.001 the zero has straighter sides and the dot holds more ink at a slant. The tilde has a deeper wave to distinguish it from a hyphen.
+
+The [build](BUILD.md) compares 38 pairs at every whole pixel size from 12 to 48 px across 349 combinations of weight, width and slant. That includes the spaces between presets. An early `ą` grew a second opening at weight 425, width 70 and slant −16°. Neither neighbouring preset showed it.
 
 Check your own renderer at the size you use. At four pixels across, a zero cannot fit two walls, two gaps and a dot. Widen the cell or pick the slashed zero. If something else looks off, [report it](https://github.com/thesammykins/Keelturn-Mono/issues/new?template=font.yml) with the text, a PNG at native scale and a comparison that shows what changed.
 
-Keelturn Mono is open source under the [SIL Open Font License 1.1](LICENSE). The original letters and grid share the font with 10,624 mappings from [Nerd Fonts 3.5.1](notices/README.md). Keep the [third-party notices](notices/) with redistributed copies.
+## Who made the font
+
+Sammykins Inc publishes Keelturn Mono under the [SIL Open Font License 1.1](LICENSE). AI agents generated all the original lettering and artwork with [Cue](https://github.com/thesammykins/cue). People directed and reviewed the work. No human drew or manually adjusted those outlines.
+
+The 10,624 mappings from [Nerd Fonts 3.5.1](notices/README.md) are third-party artwork. Keep the [notices](notices/) with redistributed copies. Each font contains the credits and version. To check an exact download, compare its SHA-256 with the [build record](proof/build.json) from the same revision.

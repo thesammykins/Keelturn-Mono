@@ -299,13 +299,11 @@ def patch(f, styles):
     os2.usLastCharIndex = 65535
     os2.recalcUnicodeRanges(f)
     os2.recalcCodePageRanges(f)
-    names = f["name"]
-    for idx, s in {
-        0: "Copyright 2026 The Keelturn Mono Project Authors. Nerd Fonts symbols copyright (c) 2014 Ryan L McIntyre, (c) 2016 Ryan McIntyre and their respective authors.",
-        8: "Keelturn Mono Project",
-        11: "https://github.com/thesammykins/Keelturn-Mono",
-        13: "SIL Open Font License, Version 1.1. See bundled third-party notices for symbol credits and licenses.",
-        14: "https://openfontlicense.org/",
-    }.items():
-        names.setName(s, idx, 3, 1, 1033)
+    f["name"].setName(
+        "Copyright 2026 The Keelturn Mono Project Authors. Nerd Fonts symbols copyright (c) 2014 Ryan L McIntyre, (c) 2016 Ryan McIntyre and their respective authors.",
+        0,
+        3,
+        1,
+        1033,
+    )
     return {cmap[cp] for cp in icons}, dividers
