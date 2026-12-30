@@ -1,0 +1,66 @@
+name: Report a defect or request a change
+description: Show the exact characters and settings that make the difference.
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Letter or symbol design
+        - Spacing, alignment or a seam
+        - Variable axes or OpenType features
+        - Terminal grid or Nerd Fonts
+        - Installation, build or documentation
+        - Missing character or proposed addition
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Font file and version or commit
+      placeholder: KeelturnMono-VF.ttf, 1.000
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Application, operating system and versions
+      description: Include the renderer if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings
+      description: Give the size and units, display scale, line height, weight, width, slant and enabled features. For build problems, list the tool versions.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction and expected result
+      description: Paste a minimal example as text, including the code points of private symbols. What did you see, and what should have happened? For a new character, show where the current set falls short.
+    validations:
+      required: true
+  - type: upload
+    id: screenshot
+    attributes:
+      label: Screenshot at the original scale
+      description: Attach a lossless PNG with the neighbouring text. Remove credentials and private information first.
+    validations:
+      required: true
+      accept: ".png"
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Comparison or measurement
+      description: Show the same text at a different size or setting, or include a magnified crop with the affected pixels marked. For a build failure, paste the exact command and its output.
+    validations:
+      required: true
+  - type: checkboxes
+    id: evidence
+    attributes:
+      label: Evidence
+      options:
+        - label: I included a screenshot and a separate comparison or measurement.
+          required: true
